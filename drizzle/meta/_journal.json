@@ -1,0 +1,20 @@
+{
+  "version": "7",
+  "dialect": "sqlite",
+  "entries": [
+    {
+      "idx": 0,
+      "version": "6",
+      "when": 1786481226205,
+      "tag": "0000_round_pete_wisdom",
+      "breakpoints": true
+    },
+    {
+      "idx": 1,
+      "version": "6",
+      "when": 1786482339352,
+      "tag": "0001_jittery_stepford_cuckoos",
+      "breakpoints": true
+    }
+  ]
+}
